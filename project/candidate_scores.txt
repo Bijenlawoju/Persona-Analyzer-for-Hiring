@@ -1,0 +1,39 @@
+================================================
+        NEPAL ARMY - CANDIDATE SCORE SUMMARY
+================================================
+
+================================================
+       NEPAL ARMY - CHARACTER ASSESSMENT REPORT
+================================================
+CandidateID : C001
+Name        : Bijen Lawoju
+Age         : 19
+Phone       : 9761625423
+------------------------------------------------
+TRAIT SCORES & PROFILE
+------------------------------------------------
+1. Neuroticism       : 10/20  [MODERATE]
+   -> Occasionally affected by stress, generally manages emotions adequately.
+
+2. Openness          : 13/20  [MODERATE]
+   -> Adaptable when needed, balances tradition with flexibility.
+
+3. Extraversion      : 15/20  [MODERATE]
+   -> Comfortable in both team and solo tasks, situationally assertive.
+
+4. Agreeableness     : 13/20  [MODERATE]
+   -> Cooperative yet capable of standing firm when needed.
+
+5. Conscientiousness : 14/20  [MODERATE]
+   -> Reasonably organized and reliable under normal conditions.
+
+------------------------------------------------
+OVERALL SCORE            : 65/100
+------------------------------------------------
+TRAIT SUMMARY
+  Strongest Trait  : Extraversion (15/20)
+  Weakest Trait    : Neuroticism (10/20)
+  * Note: Low Neuroticism = High Emotional Stability
+
+================================================
+

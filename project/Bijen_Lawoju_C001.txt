@@ -1,0 +1,208 @@
+CandidateID: C001
+Name: Bijen Lawoju
+Age: 19
+Phone: 9761625423
+==================================
+QuestionID: 1.8
+Trait: Openness
+Question: the design of everyday objects such as furniture tools and packaging
+SelectedOption: C
+SelectedText: is an important consideration in most purchases
+Marks: 1
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 1.9
+Trait: Openness
+Question: you visit a museum or gallery and your experience is
+SelectedOption: B
+SelectedText: enjoyable for a short visit
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 1.18
+Trait: Openness
+Question: when shopping for essentials you
+SelectedOption: B
+SelectedText: buy the same brands you trust
+Marks: 4
+TimeTakenSeconds: 1
+----------------------------------
+QuestionID: 1.24
+Trait: Openness
+Question: when you do not understand how something works
+SelectedOption: A
+SelectedText: investigate thoroughly and enjoy the process
+Marks: 1
+TimeTakenSeconds: 3
+----------------------------------
+QuestionID: 1.32
+Trait: Openness
+Question: sfsdf
+SelectedOption: A
+SelectedText: fdsfsdf
+Marks: 4
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 2.11
+Trait: Conscientiousness
+Question: a deadline is approaching for something you are responsible for
+SelectedOption: B
+SelectedText: usually complete it on time
+Marks: 3
+TimeTakenSeconds: 1
+----------------------------------
+QuestionID: 2.16
+Trait: Conscientiousness
+Question: your goals for yourself are
+SelectedOption: D
+SelectedText: highly ambitious
+Marks: 1
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 2.22
+Trait: Conscientiousness
+Question: when working on long-term goals
+SelectedOption: A
+SelectedText: struggle to maintain consistent effort
+Marks: 4
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 2.23
+Trait: Conscientiousness
+Question: your ability to resist temptations is
+SelectedOption: D
+SelectedText: strong and you usually resist
+Marks: 2
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 2.26
+Trait: Conscientiousness
+Question: when planning projects you
+SelectedOption: B
+SelectedText: start and figure it out as you go
+Marks: 4
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 3.6
+Trait: Extraversion
+Question: at a networking event you
+SelectedOption: B
+SelectedText: engage with a few people
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 3.13
+Trait: Extraversion
+Question: in a meeting you disagree with the direction being taken
+SelectedOption: D
+SelectedText: express concerns diplomatically
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 3.16
+Trait: Extraversion
+Question: your typical day involves
+SelectedOption: A
+SelectedText: staying busy with various tasks
+Marks: 2
+TimeTakenSeconds: 1
+----------------------------------
+QuestionID: 3.18
+Trait: Extraversion
+Question: during a vacation you prefer to
+SelectedOption: D
+SelectedText: relax and unwind
+Marks: 4
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 3.19
+Trait: Extraversion
+Question: your energy levels throughout the day are
+SelectedOption: C
+SelectedText: moderate and steady
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 4.1
+Trait: Agreeableness
+Question: a stranger offers to help you with something unexpectedly
+SelectedOption: D
+SelectedText: accept cautiously while staying alert
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 4.3
+Trait: Agreeableness
+Question: your general assumption about people's intentions is
+SelectedOption: D
+SelectedText: most people are generally good-natured
+Marks: 2
+TimeTakenSeconds: 1
+----------------------------------
+QuestionID: 4.4
+Trait: Agreeableness
+Question: a colleague asks to borrow something valuable
+SelectedOption: D
+SelectedText: agree reluctantly with conditions
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 4.19
+Trait: Agreeableness
+Question: your approach to rules and authority is
+SelectedOption: B
+SelectedText: follow reasonable rules but challenge unfair ones
+Marks: 3
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 4.20
+Trait: Agreeableness
+Question: during disagreements you tend to
+SelectedOption: D
+SelectedText: find middle ground easily
+Marks: 2
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 5.1
+Trait: Neuroticism
+Question: you are planning a trip that is three months away and thinking about preparation
+SelectedOption: C
+SelectedText: start planning but frequently check if bookings are confirmed
+Marks: 2
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 5.5
+Trait: Neuroticism
+Question: you are responsible for an event happening in two weeks
+SelectedOption: C
+SelectedText: regularly imagine things that could go wrong
+Marks: 1
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 5.14
+Trait: Neuroticism
+Question: how would you describe your emotional experience during a typical week
+SelectedOption: B
+SelectedText: highly variable depending on circumstances
+Marks: 1
+TimeTakenSeconds: 1
+----------------------------------
+QuestionID: 5.15
+Trait: Neuroticism
+Question: after a social interaction that felt awkward
+SelectedOption: A
+SelectedText: you process it briefly and forget about it
+Marks: 4
+TimeTakenSeconds: 0
+----------------------------------
+QuestionID: 5.20
+Trait: Neuroticism
+Question: you receive less interaction on a social media post than usual
+SelectedOption: C
+SelectedText: wonder what caused the lower engagement
+Marks: 2
+TimeTakenSeconds: 0
+----------------------------------
+EndOfCandidate: C001
+==================================
+
